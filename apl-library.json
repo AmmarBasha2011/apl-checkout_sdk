@@ -1,0 +1,20 @@
+{
+  "name": "checkout_sdk",
+  "package": "checkout_sdk",
+  "version": "1.0.0",
+  "title": "مكتبة checkout_sdk — مكتبة checkout_sdk للغة APL للغة APL",
+  "description": "مكتبة checkout_sdk للغة APL. كلمات عربية للغة APL تلف حزمة checkout_sdk.",
+  "entry": "checkout_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "checkout_sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "checkout_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-checkout_sdk"
+}
