@@ -3,7 +3,7 @@
  "package": "checkout_sdk",
  "version": "1.0.0",
  "title": "مكتبة checkout_sdk للغة APL",
- "description": "مكتبة checkout_sdk للغة APL. كلمات عربية للغة APL تلف حزمة checkout_sdk.",
+ "description": "التعامل مع مدفوعات Checkout.com بأسماء عربية: طرق الدفع المتعددة، وإشعارات BACS.",
  "entry": "checkout_sdk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
